@@ -1,2 +1,2 @@
 # GTA---AI.-Site
-Gere Sua Imagem no estilo Desenho
+Desenvolvido durante o acompanhamento do curso gratuito DevClub. Onde tudo começou. 
